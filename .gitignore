@@ -1,0 +1,16 @@
+# Blender and local production files
+*.blend
+*.blend[0-9]*
+*.blend@
+*.mp4
+*.mov
+*.wav
+*.log
+*.tmp
+*.bak
+__pycache__/
+work/
+output/
+recordings/
+.DS_Store
+Thumbs.db
